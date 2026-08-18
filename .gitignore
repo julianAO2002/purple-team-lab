@@ -1,0 +1,13 @@
+# ISOs y binarios grandes
+ISOs/
+*.iso
+*.gz
+*.zip
+
+# Credenciales — nunca al repo
+wazuh-credentials.txt
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.tmp
